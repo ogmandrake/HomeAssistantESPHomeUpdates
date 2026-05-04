@@ -1,0 +1,1 @@
+This is a HomeAssistat script designed to update the ESPHome devices
